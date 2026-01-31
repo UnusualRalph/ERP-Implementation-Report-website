@@ -1,0 +1,7 @@
+@import url('introduction.css');
+
+main section p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #444;
+}

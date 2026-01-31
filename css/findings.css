@@ -1,0 +1,5 @@
+@import url('introduction.css');
+
+main section p {
+    margin-bottom: 20px;
+}
